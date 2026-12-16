@@ -183,6 +183,28 @@ See [docs/metrics.md](docs/metrics.md) for exact definitions.
 
 ---
 
+## Visuals: Inference, Monitoring & Trace Slowing
+
+### 1. Inference Latency & Throughput Under Concurrency
+
+Measured across concurrency levels `1`, `5`, and `10` (`examples/llm_concurrency_and_comparison.py`): throughput peaks at `concurrency=5` (`27.66 req/s`) and drops under server contention at `concurrency=10` (`8.72 req/s`, `P95 = 1100.93 ms`).
+
+![InferBench Concurrency Latency and Throughput](docs/images/inference_benchmark.png)
+
+### 2. Model & System Resource Monitoring
+
+Live background sampling via `SystemMonitor` (`examples/torchtrace_memory_profile.py`) tracks process CPU%, system CPU%, and process RSS separately from host memory and CUDA allocated/reserved memory.
+
+![InferBench and TorchTrace Resource Monitoring](docs/images/model_monitoring.png)
+
+### 3. Trace Model Slowing & Layer/Operator Bottlenecks
+
+Measured overhead from `examples/torchtrace_cpu_profile.py` (20 iterations of `SmallResidualBlock`): unprofiled execution (`1.84 ms`) vs. forward-hook timing (`4.52 ms`) vs. full `TorchTrace` session with `torch.profiler` (`1536.71 ms`), alongside module-level hook timings and top `aten::` CPU self-time hotspots.
+
+![TorchTrace Instrumentation Slowing and Hotspots](docs/images/trace_model_slowing.png)
+
+---
+
 ## CLI Examples
 
 ```bash
