@@ -2,6 +2,8 @@
 
 **InferBench + TorchTrace** is a modular, extensible Python library for benchmarking machine learning and LLM inference workloads (**InferBench**) and profiling PyTorch model execution (**TorchTrace**).
 
+![InferBench Supported Inference Providers](docs/images/supported_providers.png)
+
 ---
 
 ## Why InferBench Exists
@@ -183,13 +185,7 @@ See [docs/metrics.md](docs/metrics.md) for exact definitions.
 
 ---
 
-## Visuals: Supported Providers, Inference, Monitoring & Trace Slowing
-
-### Supported Inference Providers
-
-InferBench supports native PyTorch, Hugging Face Transformers, vLLM, and OpenAI-compatible HTTP endpoints behind a unified benchmarking and profiling interface:
-
-![InferBench Supported Inference Providers](docs/images/supported_providers.png)
+## Visuals: Inference, Monitoring & Trace Slowing
 
 ### 1. Inference Latency & Throughput Under Concurrency
 
