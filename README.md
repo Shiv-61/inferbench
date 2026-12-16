@@ -183,7 +183,13 @@ See [docs/metrics.md](docs/metrics.md) for exact definitions.
 
 ---
 
-## Visuals: Inference, Monitoring & Trace Slowing
+## Visuals: Supported Providers, Inference, Monitoring & Trace Slowing
+
+### Supported Inference Providers
+
+InferBench supports native PyTorch, Hugging Face Transformers, vLLM, and OpenAI-compatible HTTP endpoints behind a unified benchmarking and profiling interface:
+
+![InferBench Supported Inference Providers](docs/images/supported_providers.png)
 
 ### 1. Inference Latency & Throughput Under Concurrency
 
