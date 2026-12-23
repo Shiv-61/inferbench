@@ -67,6 +67,53 @@ def compare_command(
         raise typer.Exit(code=1) from exc
 
 
+@app.command("serve")
+def serve_command(
+    host: Annotated[
+        str,
+        typer.Option("--host", help="Bind address for the live workbench telemetry server."),
+    ] = "127.0.0.1",
+    port: Annotated[
+        int,
+        typer.Option("--port", min=1, max=65535, help="Port to listen on."),
+    ] = 8765,
+    interval: Annotated[
+        float,
+        typer.Option("--interval", min=0.05, max=60.0, help="System metric sampling interval (s)."),
+    ] = 0.5,
+    artifacts_dir: Annotated[
+        list[Path] | None,
+        typer.Option("--artifacts-dir", help="Directories to scan for real InferBench JSON files."),
+    ] = None,
+    static_dir: Annotated[
+        Path | None,
+        typer.Option("--static-dir", help="Optional built frontend/dist directory to serve."),
+    ] = None,
+) -> None:
+    """Start the live InferBench telemetry + artifact server for the Workbench UI."""
+    from inferbench.monitoring.server import WorkbenchServer
+
+    dirs = artifacts_dir or [Path("benchmark_results"), Path("profile_output")]
+    resolved_static = static_dir
+    if resolved_static is None:
+        default_dist = Path("frontend/dist")
+        if default_dist.is_dir():
+            resolved_static = default_dist
+
+    server = WorkbenchServer(
+        host=host,
+        port=port,
+        interval_seconds=interval,
+        artifact_dirs=dirs,
+        static_dir=resolved_static,
+    )
+    typer.echo(f"InferBench Workbench server running at http://{host}:{port}")
+    typer.echo(f"  Live telemetry : http://{host}:{port}/api/telemetry/live")
+    typer.echo(f"  SSE stream     : http://{host}:{port}/api/telemetry/stream")
+    typer.echo(f"  Artifacts      : http://{host}:{port}/api/artifacts")
+    server.serve_forever()
+
+
 @app.command("version")
 def version_command() -> None:
     """Display the installed InferBench version."""
