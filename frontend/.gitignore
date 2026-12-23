@@ -1,0 +1,5 @@
+node_modules/
+dist/
+*.tsbuildinfo
+# Demo Chrome trace is intentionally tracked even though the repo root ignores *.trace.json
+!public/data/traces/*.trace.json
