@@ -1,0 +1,242 @@
+{
+  "runs": [
+    {
+      "run_id": "744299c9455c",
+      "backend": "openai_api",
+      "model": "local-llm",
+      "device": "remote-http",
+      "precision": "auto",
+      "concurrency": 1,
+      "mean_latency_ms": 39.80535581240474,
+      "p50_latency_ms": 37.4460534994796,
+      "p95_latency_ms": 49.13532699993084,
+      "p99_latency_ms": 71.79525580049811,
+      "requests_per_second": 25.054276488427913,
+      "output_tokens_per_second": 75.16282946528374,
+      "peak_process_rss_mb": 538.19921875
+    },
+    {
+      "run_id": "e92a9e7dc355",
+      "backend": "openai_api",
+      "model": "local-llm",
+      "device": "remote-http",
+      "precision": "auto",
+      "concurrency": 5,
+      "mean_latency_ms": 148.52238643732107,
+      "p50_latency_ms": 166.66185750000295,
+      "p95_latency_ms": 171.01127625073786,
+      "p99_latency_ms": 171.01511205082716,
+      "requests_per_second": 28.56728840617849,
+      "output_tokens_per_second": 85.70186521853547,
+      "peak_process_rss_mb": 540.30078125
+    },
+    {
+      "run_id": "028f3a3c989d",
+      "backend": "openai_api",
+      "model": "local-llm",
+      "device": "remote-http",
+      "precision": "auto",
+      "concurrency": 10,
+      "mean_latency_ms": 337.72247134984354,
+      "p50_latency_ms": 237.81776350006112,
+      "p95_latency_ms": 1131.745883700114,
+      "p99_latency_ms": 1159.505517540656,
+      "requests_per_second": 16.842631561709297,
+      "output_tokens_per_second": 50.52789468512789,
+      "peak_process_rss_mb": 541.13671875
+    }
+  ],
+  "pairwise": [
+    {
+      "baseline_label": "openai_api:local-llm (744299c9455c)",
+      "candidate_label": "openai_api:local-llm (e92a9e7dc355)",
+      "baseline_backend": "openai_api",
+      "candidate_backend": "openai_api",
+      "lower_latency_run": "openai_api:local-llm (744299c9455c)",
+      "higher_throughput_run": "openai_api:local-llm (e92a9e7dc355)",
+      "lower_memory_run": "openai_api:local-llm (744299c9455c)",
+      "deltas": [
+        {
+          "metric": "Mean Latency",
+          "unit": "ms",
+          "baseline_value": 39.80535581240474,
+          "candidate_value": 148.52238643732107,
+          "absolute_diff": 108.71703062491633,
+          "percent_change": 273.12161493362737,
+          "direction": "lower_is_better",
+          "better_run": "baseline"
+        },
+        {
+          "metric": "P50 Latency",
+          "unit": "ms",
+          "baseline_value": 37.4460534994796,
+          "candidate_value": 166.66185750000295,
+          "absolute_diff": 129.21580400052335,
+          "percent_change": 345.0718885564779,
+          "direction": "lower_is_better",
+          "better_run": "baseline"
+        },
+        {
+          "metric": "P95 Latency",
+          "unit": "ms",
+          "baseline_value": 49.13532699993084,
+          "candidate_value": 171.01127625073786,
+          "absolute_diff": 121.87594925080703,
+          "percent_change": 248.0413923997668,
+          "direction": "lower_is_better",
+          "better_run": "baseline"
+        },
+        {
+          "metric": "P99 Latency",
+          "unit": "ms",
+          "baseline_value": 71.79525580049811,
+          "candidate_value": 171.01511205082716,
+          "absolute_diff": 99.21985625032904,
+          "percent_change": 138.19834631697304,
+          "direction": "lower_is_better",
+          "better_run": "baseline"
+        },
+        {
+          "metric": "Throughput",
+          "unit": "req/s",
+          "baseline_value": 25.054276488427913,
+          "candidate_value": 28.56728840617849,
+          "absolute_diff": 3.5130119177505783,
+          "percent_change": 14.021605929722899,
+          "direction": "higher_is_better",
+          "better_run": "candidate"
+        },
+        {
+          "metric": "Output Throughput",
+          "unit": "tok/s",
+          "baseline_value": 75.16282946528374,
+          "candidate_value": 85.70186521853547,
+          "absolute_diff": 10.539035753251738,
+          "percent_change": 14.021605929722906,
+          "direction": "higher_is_better",
+          "better_run": "candidate"
+        },
+        {
+          "metric": "Peak Process RSS",
+          "unit": "MB",
+          "baseline_value": 538.19921875,
+          "candidate_value": 540.30078125,
+          "absolute_diff": 2.1015625,
+          "percent_change": 0.39048040702864734,
+          "direction": "lower_is_better",
+          "better_run": "baseline"
+        },
+        {
+          "metric": "CUDA Peak Allocated",
+          "unit": "MB",
+          "baseline_value": null,
+          "candidate_value": null,
+          "absolute_diff": null,
+          "percent_change": null,
+          "direction": "lower_is_better",
+          "better_run": "unavailable"
+        }
+      ],
+      "tradeoffs": [
+        "openai_api:local-llm (744299c9455c) achieves lower mean latency, whereas openai_api:local-llm (e92a9e7dc355) achieves higher request throughput.",
+        "Concurrency differs (baseline=1, candidate=5); compare throughput alongside tail latency."
+      ],
+      "equivalence_warnings": []
+    },
+    {
+      "baseline_label": "openai_api:local-llm (744299c9455c)",
+      "candidate_label": "openai_api:local-llm (028f3a3c989d)",
+      "baseline_backend": "openai_api",
+      "candidate_backend": "openai_api",
+      "lower_latency_run": "openai_api:local-llm (744299c9455c)",
+      "higher_throughput_run": "openai_api:local-llm (744299c9455c)",
+      "lower_memory_run": "openai_api:local-llm (744299c9455c)",
+      "deltas": [
+        {
+          "metric": "Mean Latency",
+          "unit": "ms",
+          "baseline_value": 39.80535581240474,
+          "candidate_value": 337.72247134984354,
+          "absolute_diff": 297.9171155374388,
+          "percent_change": 748.4347506940194,
+          "direction": "lower_is_better",
+          "better_run": "baseline"
+        },
+        {
+          "metric": "P50 Latency",
+          "unit": "ms",
+          "baseline_value": 37.4460534994796,
+          "candidate_value": 237.81776350006112,
+          "absolute_diff": 200.37171000058152,
+          "percent_change": 535.0943324464515,
+          "direction": "lower_is_better",
+          "better_run": "baseline"
+        },
+        {
+          "metric": "P95 Latency",
+          "unit": "ms",
+          "baseline_value": 49.13532699993084,
+          "candidate_value": 1131.745883700114,
+          "absolute_diff": 1082.6105567001832,
+          "percent_change": 2203.324212540006,
+          "direction": "lower_is_better",
+          "better_run": "baseline"
+        },
+        {
+          "metric": "P99 Latency",
+          "unit": "ms",
+          "baseline_value": 71.79525580049811,
+          "candidate_value": 1159.505517540656,
+          "absolute_diff": 1087.7102617401579,
+          "percent_change": 1515.0169041289373,
+          "direction": "lower_is_better",
+          "better_run": "baseline"
+        },
+        {
+          "metric": "Throughput",
+          "unit": "req/s",
+          "baseline_value": 25.054276488427913,
+          "candidate_value": 16.842631561709297,
+          "absolute_diff": -8.211644926718616,
+          "percent_change": -32.77542231367733,
+          "direction": "higher_is_better",
+          "better_run": "baseline"
+        },
+        {
+          "metric": "Output Throughput",
+          "unit": "tok/s",
+          "baseline_value": 75.16282946528374,
+          "candidate_value": 50.52789468512789,
+          "absolute_diff": -24.634934780155845,
+          "percent_change": -32.77542231367733,
+          "direction": "higher_is_better",
+          "better_run": "baseline"
+        },
+        {
+          "metric": "Peak Process RSS",
+          "unit": "MB",
+          "baseline_value": 538.19921875,
+          "candidate_value": 541.13671875,
+          "absolute_diff": 2.9375,
+          "percent_change": 0.5458016098244289,
+          "direction": "lower_is_better",
+          "better_run": "baseline"
+        },
+        {
+          "metric": "CUDA Peak Allocated",
+          "unit": "MB",
+          "baseline_value": null,
+          "candidate_value": null,
+          "absolute_diff": null,
+          "percent_change": null,
+          "direction": "lower_is_better",
+          "better_run": "unavailable"
+        }
+      ],
+      "tradeoffs": [
+        "Concurrency differs (baseline=1, candidate=10); compare throughput alongside tail latency."
+      ],
+      "equivalence_warnings": []
+    }
+  ]
+}

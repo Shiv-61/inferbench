@@ -1,0 +1,430 @@
+{
+  "timestamp": "2026-12-15T20:03:02.284294+00:00",
+  "duration_ms": 1536.707989000206,
+  "activities": [
+    "cpu"
+  ],
+  "cuda_enabled": false,
+  "environment": {
+    "library_version": "0.1.0",
+    "python_version": "3.12.3",
+    "python_implementation": "CPython",
+    "os": "Linux 7.0.0-44-generic",
+    "platform": "linux",
+    "cpu_info": "x86_64",
+    "cpu_count_logical": 12,
+    "torch_version": "2.15.0+cu132",
+    "cuda_available": false,
+    "cuda_version": "13.2",
+    "gpu_model": null,
+    "gpu_count": 0
+  },
+  "memory": {
+    "process_rss_mb": 668.9609375,
+    "peak_process_rss_mb": 668.9609375,
+    "system_memory_total_mb": 7621.20703125,
+    "system_memory_available_mb": 1190.75390625,
+    "cuda_available": false,
+    "cuda_allocated_mb": 0.0,
+    "cuda_reserved_mb": 0.0,
+    "cuda_peak_allocated_mb": 0.0,
+    "cuda_peak_reserved_mb": 0.0
+  },
+  "gpu_stats": [],
+  "operators": [
+    {
+      "name": "aten::linear",
+      "call_count": 40,
+      "cpu_total_us": 1152.734,
+      "cpu_self_us": 109.80500000000347,
+      "cuda_total_us": 0.0,
+      "cuda_self_us": 0.0,
+      "cpu_memory_bytes": 245760,
+      "cuda_memory_bytes": 0,
+      "self_cpu_memory_bytes": 0,
+      "self_cuda_memory_bytes": 0,
+      "input_shapes": []
+    },
+    {
+      "name": "aten::addmm",
+      "call_count": 40,
+      "cpu_total_us": 865.7069999999994,
+      "cpu_self_us": 628.5209999999988,
+      "cuda_total_us": 0.0,
+      "cuda_self_us": 0.0,
+      "cpu_memory_bytes": 245760,
+      "cuda_memory_bytes": 0,
+      "self_cpu_memory_bytes": 245760,
+      "self_cuda_memory_bytes": 0,
+      "input_shapes": []
+    },
+    {
+      "name": "aten::gelu",
+      "call_count": 20,
+      "cpu_total_us": 785.3499999999997,
+      "cpu_self_us": 785.3499999999997,
+      "cuda_total_us": 0.0,
+      "cuda_self_us": 0.0,
+      "cpu_memory_bytes": 163840,
+      "cuda_memory_bytes": 0,
+      "self_cpu_memory_bytes": 163840,
+      "self_cuda_memory_bytes": 0,
+      "input_shapes": []
+    },
+    {
+      "name": "aten::layer_norm",
+      "call_count": 20,
+      "cpu_total_us": 710.685000000001,
+      "cpu_self_us": 277.0649999999995,
+      "cuda_total_us": 0.0,
+      "cuda_self_us": 0.0,
+      "cpu_memory_bytes": 81920,
+      "cuda_memory_bytes": 0,
+      "self_cpu_memory_bytes": -2560,
+      "self_cuda_memory_bytes": 0,
+      "input_shapes": []
+    },
+    {
+      "name": "aten::native_layer_norm",
+      "call_count": 20,
+      "cpu_total_us": 433.6200000000015,
+      "cpu_self_us": 323.0930000000012,
+      "cuda_total_us": 0.0,
+      "cuda_self_us": 0.0,
+      "cpu_memory_bytes": 84480,
+      "cuda_memory_bytes": 0,
+      "self_cpu_memory_bytes": 0,
+      "self_cuda_memory_bytes": 0,
+      "input_shapes": []
+    },
+    {
+      "name": "aten::t",
+      "call_count": 40,
+      "cpu_total_us": 177.22199999999702,
+      "cpu_self_us": 59.04599999999846,
+      "cuda_total_us": 0.0,
+      "cuda_self_us": 0.0,
+      "cpu_memory_bytes": 0,
+      "cuda_memory_bytes": 0,
+      "self_cpu_memory_bytes": 0,
+      "self_cuda_memory_bytes": 0,
+      "input_shapes": []
+    },
+    {
+      "name": "aten::expand",
+      "call_count": 40,
+      "cpu_total_us": 124.16900000000169,
+      "cpu_self_us": 97.80800000000158,
+      "cuda_total_us": 0.0,
+      "cuda_self_us": 0.0,
+      "cpu_memory_bytes": 0,
+      "cuda_memory_bytes": 0,
+      "self_cpu_memory_bytes": 0,
+      "self_cuda_memory_bytes": 0,
+      "input_shapes": []
+    },
+    {
+      "name": "aten::transpose",
+      "call_count": 40,
+      "cpu_total_us": 118.17599999999857,
+      "cpu_self_us": 78.02799999999843,
+      "cuda_total_us": 0.0,
+      "cuda_self_us": 0.0,
+      "cpu_memory_bytes": 0,
+      "cuda_memory_bytes": 0,
+      "self_cpu_memory_bytes": 0,
+      "self_cuda_memory_bytes": 0,
+      "input_shapes": []
+    },
+    {
+      "name": "aten::copy_",
+      "call_count": 40,
+      "cpu_total_us": 100.78300000000058,
+      "cpu_self_us": 100.78300000000058,
+      "cuda_total_us": 0.0,
+      "cuda_self_us": 0.0,
+      "cpu_memory_bytes": 0,
+      "cuda_memory_bytes": 0,
+      "self_cpu_memory_bytes": 0,
+      "self_cuda_memory_bytes": 0,
+      "input_shapes": []
+    },
+    {
+      "name": "aten::empty",
+      "call_count": 60,
+      "cpu_total_us": 81.75899999999933,
+      "cpu_self_us": 81.75899999999933,
+      "cuda_total_us": 0.0,
+      "cuda_self_us": 0.0,
+      "cpu_memory_bytes": 84480,
+      "cuda_memory_bytes": 0,
+      "self_cpu_memory_bytes": 84480,
+      "self_cuda_memory_bytes": 0,
+      "input_shapes": []
+    },
+    {
+      "name": "aten::add",
+      "call_count": 20,
+      "cpu_total_us": 69.10099999999761,
+      "cpu_self_us": 69.10099999999761,
+      "cuda_total_us": 0.0,
+      "cuda_self_us": 0.0,
+      "cpu_memory_bytes": 81920,
+      "cuda_memory_bytes": 0,
+      "self_cpu_memory_bytes": 81920,
+      "self_cuda_memory_bytes": 0,
+      "input_shapes": []
+    },
+    {
+      "name": "aten::as_strided",
+      "call_count": 80,
+      "cpu_total_us": 66.50900000000024,
+      "cpu_self_us": 66.50900000000024,
+      "cuda_total_us": 0.0,
+      "cuda_self_us": 0.0,
+      "cpu_memory_bytes": 0,
+      "cuda_memory_bytes": 0,
+      "self_cpu_memory_bytes": 0,
+      "self_cuda_memory_bytes": 0,
+      "input_shapes": []
+    },
+    {
+      "name": "aten::view",
+      "call_count": 40,
+      "cpu_total_us": 28.76800000000094,
+      "cpu_self_us": 28.76800000000094,
+      "cuda_total_us": 0.0,
+      "cuda_self_us": 0.0,
+      "cpu_memory_bytes": 0,
+      "cuda_memory_bytes": 0,
+      "self_cpu_memory_bytes": 0,
+      "self_cuda_memory_bytes": 0,
+      "input_shapes": []
+    },
+    {
+      "name": "aten::resolve_conj",
+      "call_count": 80,
+      "cpu_total_us": 12.233999999998332,
+      "cpu_self_us": 12.233999999998332,
+      "cuda_total_us": 0.0,
+      "cuda_self_us": 0.0,
+      "cpu_memory_bytes": 0,
+      "cuda_memory_bytes": 0,
+      "self_cpu_memory_bytes": 0,
+      "self_cuda_memory_bytes": 0,
+      "input_shapes": []
+    },
+    {
+      "name": "[memory]",
+      "call_count": 99,
+      "cpu_total_us": 0.0,
+      "cpu_self_us": 0.0,
+      "cuda_total_us": 0.0,
+      "cuda_self_us": 0.0,
+      "cpu_memory_bytes": -569344,
+      "cuda_memory_bytes": 0,
+      "self_cpu_memory_bytes": -569344,
+      "self_cuda_memory_bytes": 0,
+      "input_shapes": []
+    }
+  ],
+  "layers": [
+    {
+      "module_name": "<root>",
+      "module_type": "SmallResidualBlock",
+      "call_count": 20,
+      "total_duration_ms": 4.518026003097475,
+      "mean_duration_ms": 0.22590130015487375,
+      "max_duration_ms": 1.4161160006551654,
+      "input_shapes": [
+        [
+          16,
+          64
+        ]
+      ],
+      "output_shapes": [
+        [
+          16,
+          64
+        ]
+      ]
+    },
+    {
+      "module_name": "norm",
+      "module_type": "LayerNorm",
+      "call_count": 20,
+      "total_duration_ms": 1.4739020025444916,
+      "mean_duration_ms": 0.07369510012722458,
+      "max_duration_ms": 0.983216999884462,
+      "input_shapes": [
+        [
+          16,
+          64
+        ]
+      ],
+      "output_shapes": [
+        [
+          16,
+          64
+        ]
+      ]
+    },
+    {
+      "module_name": "act",
+      "module_type": "GELU",
+      "call_count": 20,
+      "total_duration_ms": 0.903747998563631,
+      "mean_duration_ms": 0.04518739992818155,
+      "max_duration_ms": 0.2885690000766772,
+      "input_shapes": [
+        [
+          16,
+          128
+        ]
+      ],
+      "output_shapes": [
+        [
+          16,
+          128
+        ]
+      ]
+    },
+    {
+      "module_name": "fc1",
+      "module_type": "Linear",
+      "call_count": 20,
+      "total_duration_ms": 0.7181810005931766,
+      "mean_duration_ms": 0.03590905002965883,
+      "max_duration_ms": 0.13930500062997453,
+      "input_shapes": [
+        [
+          16,
+          64
+        ]
+      ],
+      "output_shapes": [
+        [
+          16,
+          128
+        ]
+      ]
+    },
+    {
+      "module_name": "fc2",
+      "module_type": "Linear",
+      "call_count": 20,
+      "total_duration_ms": 0.67206800031272,
+      "mean_duration_ms": 0.033603400015636,
+      "max_duration_ms": 0.04721099958260311,
+      "input_shapes": [
+        [
+          16,
+          128
+        ]
+      ],
+      "output_shapes": [
+        [
+          16,
+          64
+        ]
+      ]
+    }
+  ],
+  "system_samples": [
+    {
+      "timestamp": "2026-12-15T20:03:00.713693+00:00",
+      "process_cpu_percent": 0.0,
+      "system_cpu_percent": 0.0,
+      "process_rss_mb": 527.8125
+    },
+    {
+      "timestamp": "2026-12-15T20:03:00.818466+00:00",
+      "process_cpu_percent": 256.8,
+      "system_cpu_percent": 0.0,
+      "process_rss_mb": 530.50390625
+    },
+    {
+      "timestamp": "2026-12-15T20:03:00.919834+00:00",
+      "process_cpu_percent": 105.3,
+      "system_cpu_percent": 19.2,
+      "process_rss_mb": 542.73828125
+    },
+    {
+      "timestamp": "2026-12-15T20:03:01.020783+00:00",
+      "process_cpu_percent": 99.0,
+      "system_cpu_percent": 17.4,
+      "process_rss_mb": 553.97265625
+    },
+    {
+      "timestamp": "2026-12-15T20:03:01.126250+00:00",
+      "process_cpu_percent": 95.9,
+      "system_cpu_percent": 17.6,
+      "process_rss_mb": 561.4140625
+    },
+    {
+      "timestamp": "2026-12-15T20:03:01.228236+00:00",
+      "process_cpu_percent": 97.6,
+      "system_cpu_percent": 17.9,
+      "process_rss_mb": 627.4609375
+    },
+    {
+      "timestamp": "2026-12-15T20:03:01.370578+00:00",
+      "process_cpu_percent": 98.4,
+      "system_cpu_percent": 18.3,
+      "process_rss_mb": 630.0625
+    },
+    {
+      "timestamp": "2026-12-15T20:03:01.471699+00:00",
+      "process_cpu_percent": 108.2,
+      "system_cpu_percent": 18.2,
+      "process_rss_mb": 636.26171875
+    },
+    {
+      "timestamp": "2026-12-15T20:03:01.572397+00:00",
+      "process_cpu_percent": 89.0,
+      "system_cpu_percent": 17.4,
+      "process_rss_mb": 641.44921875
+    },
+    {
+      "timestamp": "2026-12-15T20:03:01.718162+00:00",
+      "process_cpu_percent": 119.0,
+      "system_cpu_percent": 16.8,
+      "process_rss_mb": 647.3515625
+    },
+    {
+      "timestamp": "2026-12-15T20:03:01.827406+00:00",
+      "process_cpu_percent": 88.2,
+      "system_cpu_percent": 21.5,
+      "process_rss_mb": 653.37890625
+    },
+    {
+      "timestamp": "2026-12-15T20:03:01.993989+00:00",
+      "process_cpu_percent": 99.8,
+      "system_cpu_percent": 24.2,
+      "process_rss_mb": 655.2578125
+    },
+    {
+      "timestamp": "2026-12-15T20:03:02.096087+00:00",
+      "process_cpu_percent": 108.4,
+      "system_cpu_percent": 47.2,
+      "process_rss_mb": 661.4140625
+    },
+    {
+      "timestamp": "2026-12-15T20:03:02.203463+00:00",
+      "process_cpu_percent": 78.4,
+      "system_cpu_percent": 38.3,
+      "process_rss_mb": 664.3125
+    }
+  ],
+  "bottlenecks": [
+    "CPU hotspot operator 'aten::gelu': 0.785 ms self (28.9% of top-operator CPU self time, calls=20).",
+    "CPU hotspot operator 'aten::addmm': 0.629 ms self (23.1% of top-operator CPU self time, calls=40).",
+    "CPU hotspot operator 'aten::native_layer_norm': 0.323 ms self (11.9% of top-operator CPU self time, calls=20).",
+    "CPU hotspot operator 'aten::layer_norm': 0.277 ms self (10.2% of top-operator CPU self time, calls=20).",
+    "Top layer '<root>' (SmallResidualBlock): 4.518 ms total across 20 call(s).",
+    "Top layer 'norm' (LayerNorm): 1.474 ms total across 20 call(s).",
+    "Top layer 'act' (GELU): 0.904 ms total across 20 call(s)."
+  ],
+  "trace_path": "profile_output/cpu_profile.trace.json",
+  "hook_overhead_note": "Layer-level forward-hook timing introduces instrumentation overhead and should be compared against unprofiled runs when measuring absolute latency."
+}
