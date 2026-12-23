@@ -1,0 +1,429 @@
+{
+  "timestamp": "2026-12-15T20:03:06.644288+00:00",
+  "duration_ms": 1541.2712899997132,
+  "activities": [
+    "cpu"
+  ],
+  "cuda_enabled": false,
+  "environment": {
+    "library_version": "0.1.0",
+    "python_version": "3.12.3",
+    "python_implementation": "CPython",
+    "os": "Linux 7.0.0-44-generic",
+    "platform": "linux",
+    "cpu_info": "x86_64",
+    "cpu_count_logical": 12,
+    "torch_version": "2.15.0+cu132",
+    "cuda_available": false,
+    "cuda_version": "13.2",
+    "gpu_model": null,
+    "gpu_count": 0
+  },
+  "memory": {
+    "process_rss_mb": 664.46875,
+    "peak_process_rss_mb": 664.46875,
+    "system_memory_total_mb": 7621.20703125,
+    "system_memory_available_mb": 1170.03515625,
+    "cuda_available": false,
+    "cuda_allocated_mb": 0.0,
+    "cuda_reserved_mb": 0.0,
+    "cuda_peak_allocated_mb": 0.0,
+    "cuda_peak_reserved_mb": 0.0
+  },
+  "gpu_stats": [],
+  "operators": [
+    {
+      "name": "aten::linear",
+      "call_count": 10,
+      "cpu_total_us": 21432.35099999999,
+      "cpu_self_us": 83.541999999994,
+      "cuda_total_us": 0.0,
+      "cuda_self_us": 0.0,
+      "cpu_memory_bytes": 204800,
+      "cuda_memory_bytes": 0,
+      "self_cpu_memory_bytes": 0,
+      "self_cuda_memory_bytes": 0,
+      "input_shapes": []
+    },
+    {
+      "name": "aten::addmm",
+      "call_count": 10,
+      "cpu_total_us": 21158.062,
+      "cpu_self_us": 20974.39500000001,
+      "cuda_total_us": 0.0,
+      "cuda_self_us": 0.0,
+      "cpu_memory_bytes": 204800,
+      "cuda_memory_bytes": 0,
+      "self_cpu_memory_bytes": 204800,
+      "self_cuda_memory_bytes": 0,
+      "input_shapes": []
+    },
+    {
+      "name": "aten::tanh",
+      "call_count": 5,
+      "cpu_total_us": 1662.9039999999986,
+      "cpu_self_us": 1662.9039999999986,
+      "cuda_total_us": 0.0,
+      "cuda_self_us": 0.0,
+      "cpu_memory_bytes": 40960,
+      "cuda_memory_bytes": 0,
+      "self_cpu_memory_bytes": 40960,
+      "self_cuda_memory_bytes": 0,
+      "input_shapes": []
+    },
+    {
+      "name": "aten::t",
+      "call_count": 10,
+      "cpu_total_us": 190.74699999999734,
+      "cpu_self_us": 71.87800000000584,
+      "cuda_total_us": 0.0,
+      "cuda_self_us": 0.0,
+      "cpu_memory_bytes": 0,
+      "cuda_memory_bytes": 0,
+      "self_cpu_memory_bytes": 0,
+      "self_cuda_memory_bytes": 0,
+      "input_shapes": []
+    },
+    {
+      "name": "aten::relu",
+      "call_count": 5,
+      "cpu_total_us": 122.25899999999456,
+      "cpu_self_us": 21.896999999993568,
+      "cuda_total_us": 0.0,
+      "cuda_self_us": 0.0,
+      "cpu_memory_bytes": 163840,
+      "cuda_memory_bytes": 0,
+      "self_cpu_memory_bytes": 0,
+      "self_cuda_memory_bytes": 0,
+      "input_shapes": []
+    },
+    {
+      "name": "aten::transpose",
+      "call_count": 10,
+      "cpu_total_us": 118.8689999999915,
+      "cpu_self_us": 89.45699999999118,
+      "cuda_total_us": 0.0,
+      "cuda_self_us": 0.0,
+      "cpu_memory_bytes": 0,
+      "cuda_memory_bytes": 0,
+      "self_cpu_memory_bytes": 0,
+      "self_cuda_memory_bytes": 0,
+      "input_shapes": []
+    },
+    {
+      "name": "aten::copy_",
+      "call_count": 10,
+      "cpu_total_us": 106.37799999999902,
+      "cpu_self_us": 106.37799999999902,
+      "cuda_total_us": 0.0,
+      "cuda_self_us": 0.0,
+      "cpu_memory_bytes": 0,
+      "cuda_memory_bytes": 0,
+      "self_cpu_memory_bytes": 0,
+      "self_cuda_memory_bytes": 0,
+      "input_shapes": []
+    },
+    {
+      "name": "aten::clamp_min",
+      "call_count": 5,
+      "cpu_total_us": 100.36200000000099,
+      "cpu_self_us": 100.36200000000099,
+      "cuda_total_us": 0.0,
+      "cuda_self_us": 0.0,
+      "cpu_memory_bytes": 163840,
+      "cuda_memory_bytes": 0,
+      "self_cpu_memory_bytes": 163840,
+      "self_cuda_memory_bytes": 0,
+      "input_shapes": []
+    },
+    {
+      "name": "aten::expand",
+      "call_count": 10,
+      "cpu_total_us": 68.48099999999567,
+      "cpu_self_us": 59.01299999999685,
+      "cuda_total_us": 0.0,
+      "cuda_self_us": 0.0,
+      "cpu_memory_bytes": 0,
+      "cuda_memory_bytes": 0,
+      "self_cpu_memory_bytes": 0,
+      "self_cuda_memory_bytes": 0,
+      "input_shapes": []
+    },
+    {
+      "name": "aten::as_strided",
+      "call_count": 20,
+      "cpu_total_us": 38.87999999999914,
+      "cpu_self_us": 38.87999999999914,
+      "cuda_total_us": 0.0,
+      "cuda_self_us": 0.0,
+      "cpu_memory_bytes": 0,
+      "cuda_memory_bytes": 0,
+      "self_cpu_memory_bytes": 0,
+      "self_cuda_memory_bytes": 0,
+      "input_shapes": []
+    },
+    {
+      "name": "aten::resolve_conj",
+      "call_count": 20,
+      "cpu_total_us": 8.80799999999465,
+      "cpu_self_us": 8.80799999999465,
+      "cuda_total_us": 0.0,
+      "cuda_self_us": 0.0,
+      "cpu_memory_bytes": 0,
+      "cuda_memory_bytes": 0,
+      "self_cpu_memory_bytes": 0,
+      "self_cuda_memory_bytes": 0,
+      "input_shapes": []
+    },
+    {
+      "name": "[memory]",
+      "call_count": 19,
+      "cpu_total_us": 0.0,
+      "cpu_self_us": 0.0,
+      "cuda_total_us": 0.0,
+      "cuda_self_us": 0.0,
+      "cpu_memory_bytes": -401408,
+      "cuda_memory_bytes": 0,
+      "self_cpu_memory_bytes": -401408,
+      "self_cuda_memory_bytes": 0,
+      "input_shapes": []
+    }
+  ],
+  "layers": [
+    {
+      "module_name": "<root>",
+      "module_type": "TwoStageMLP",
+      "call_count": 5,
+      "total_duration_ms": 24.742820000028587,
+      "mean_duration_ms": 4.948564000005717,
+      "max_duration_ms": 23.600139999871317,
+      "input_shapes": [
+        [
+          32,
+          128
+        ]
+      ],
+      "output_shapes": [
+        [
+          32,
+          64
+        ]
+      ]
+    },
+    {
+      "module_name": "stage1",
+      "module_type": "Sequential",
+      "call_count": 5,
+      "total_duration_ms": 12.422842999512795,
+      "mean_duration_ms": 2.484568599902559,
+      "max_duration_ms": 11.754698000004282,
+      "input_shapes": [
+        [
+          32,
+          128
+        ]
+      ],
+      "output_shapes": [
+        [
+          32,
+          256
+        ]
+      ]
+    },
+    {
+      "module_name": "stage2",
+      "module_type": "Sequential",
+      "call_count": 5,
+      "total_duration_ms": 12.157101000411785,
+      "mean_duration_ms": 2.431420200082357,
+      "max_duration_ms": 11.771753000175522,
+      "input_shapes": [
+        [
+          32,
+          256
+        ]
+      ],
+      "output_shapes": [
+        [
+          32,
+          64
+        ]
+      ]
+    },
+    {
+      "module_name": "stage1.0",
+      "module_type": "Linear",
+      "call_count": 5,
+      "total_duration_ms": 11.921426999833784,
+      "mean_duration_ms": 2.384285399966757,
+      "max_duration_ms": 11.432441000579274,
+      "input_shapes": [
+        [
+          32,
+          128
+        ]
+      ],
+      "output_shapes": [
+        [
+          32,
+          256
+        ]
+      ]
+    },
+    {
+      "module_name": "stage2.0",
+      "module_type": "Linear",
+      "call_count": 5,
+      "total_duration_ms": 9.811553000872664,
+      "mean_duration_ms": 1.9623106001745327,
+      "max_duration_ms": 9.576320000633132,
+      "input_shapes": [
+        [
+          32,
+          256
+        ]
+      ],
+      "output_shapes": [
+        [
+          32,
+          64
+        ]
+      ]
+    },
+    {
+      "module_name": "stage2.1",
+      "module_type": "Tanh",
+      "call_count": 5,
+      "total_duration_ms": 2.1804380012326874,
+      "mean_duration_ms": 0.4360876002465375,
+      "max_duration_ms": 2.1013550003772252,
+      "input_shapes": [
+        [
+          32,
+          64
+        ]
+      ],
+      "output_shapes": [
+        [
+          32,
+          64
+        ]
+      ]
+    },
+    {
+      "module_name": "stage1.1",
+      "module_type": "ReLU",
+      "call_count": 5,
+      "total_duration_ms": 0.27053599933424266,
+      "mean_duration_ms": 0.05410719986684853,
+      "max_duration_ms": 0.17989099978876766,
+      "input_shapes": [
+        [
+          32,
+          256
+        ]
+      ],
+      "output_shapes": [
+        [
+          32,
+          256
+        ]
+      ]
+    }
+  ],
+  "system_samples": [
+    {
+      "timestamp": "2026-12-15T20:03:05.095291+00:00",
+      "process_cpu_percent": 0.0,
+      "system_cpu_percent": 0.0,
+      "process_rss_mb": 521.9375
+    },
+    {
+      "timestamp": "2026-12-15T20:03:05.197038+00:00",
+      "process_cpu_percent": 98.5,
+      "system_cpu_percent": 0.0,
+      "process_rss_mb": 525.16796875
+    },
+    {
+      "timestamp": "2026-12-15T20:03:05.298446+00:00",
+      "process_cpu_percent": 99.2,
+      "system_cpu_percent": 18.2,
+      "process_rss_mb": 536.1640625
+    },
+    {
+      "timestamp": "2026-12-15T20:03:05.399450+00:00",
+      "process_cpu_percent": 108.7,
+      "system_cpu_percent": 16.8,
+      "process_rss_mb": 547.9296875
+    },
+    {
+      "timestamp": "2026-12-15T20:03:05.506083+00:00",
+      "process_cpu_percent": 93.9,
+      "system_cpu_percent": 18.0,
+      "process_rss_mb": 555.5
+    },
+    {
+      "timestamp": "2026-12-15T20:03:05.608355+00:00",
+      "process_cpu_percent": 97.7,
+      "system_cpu_percent": 17.2,
+      "process_rss_mb": 621.55859375
+    },
+    {
+      "timestamp": "2026-12-15T20:03:05.753825+00:00",
+      "process_cpu_percent": 104.2,
+      "system_cpu_percent": 18.0,
+      "process_rss_mb": 624.1328125
+    },
+    {
+      "timestamp": "2026-12-15T20:03:05.857275+00:00",
+      "process_cpu_percent": 104.7,
+      "system_cpu_percent": 20.0,
+      "process_rss_mb": 627.46484375
+    },
+    {
+      "timestamp": "2026-12-15T20:03:05.958145+00:00",
+      "process_cpu_percent": 89.0,
+      "system_cpu_percent": 18.2,
+      "process_rss_mb": 635.3828125
+    },
+    {
+      "timestamp": "2026-12-15T20:03:06.116695+00:00",
+      "process_cpu_percent": 116.8,
+      "system_cpu_percent": 17.6,
+      "process_rss_mb": 640.53515625
+    },
+    {
+      "timestamp": "2026-12-15T20:03:06.231701+00:00",
+      "process_cpu_percent": 95.6,
+      "system_cpu_percent": 18.2,
+      "process_rss_mb": 647.25
+    },
+    {
+      "timestamp": "2026-12-15T20:03:06.378154+00:00",
+      "process_cpu_percent": 99.8,
+      "system_cpu_percent": 17.5,
+      "process_rss_mb": 649.33984375
+    },
+    {
+      "timestamp": "2026-12-15T20:03:06.482936+00:00",
+      "process_cpu_percent": 89.3,
+      "system_cpu_percent": 18.3,
+      "process_rss_mb": 655.03515625
+    },
+    {
+      "timestamp": "2026-12-15T20:03:06.584360+00:00",
+      "process_cpu_percent": 104.7,
+      "system_cpu_percent": 18.1,
+      "process_rss_mb": 658.8828125
+    }
+  ],
+  "bottlenecks": [
+    "CPU hotspot operator 'aten::addmm': 20.974 ms self (90.3% of top-operator CPU self time, calls=10).",
+    "CPU hotspot operator 'aten::tanh': 1.663 ms self (7.2% of top-operator CPU self time, calls=5).",
+    "Top layer '<root>' (TwoStageMLP): 24.743 ms total across 5 call(s).",
+    "Top layer 'stage1' (Sequential): 12.423 ms total across 5 call(s).",
+    "Top layer 'stage2' (Sequential): 12.157 ms total across 5 call(s)."
+  ],
+  "trace_path": null,
+  "hook_overhead_note": "Layer-level forward-hook timing introduces instrumentation overhead and should be compared against unprofiled runs when measuring absolute latency."
+}
